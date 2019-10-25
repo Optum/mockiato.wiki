@@ -16,14 +16,15 @@
 
 * **[Create A New Service](https://github.com/Optum/mockiato/wiki/datamodels)**
 
+   * [Create a SOAP service using a request/response pair]()
+   * [Testing direct SOAP service call]()
+   * [Create a REST service using a request/response pair]()
+   * [Testing direct REST service call]()
+   * [MQ service]()
    * [Recording](https://github.com/Optum/mockiato/wiki/datamodels)
-
    * [Live Invocation](https://github.com/Optum/mockiato/wiki/datamodels)
-
    * [Bulk upload](https://github.com/Optum/mockiato/wiki/datamodels)
-
    * [OPEN API](https://github.com/Optum/mockiato/wiki/datamodels)
-
    * [WSDL](https://github.com/Optum/mockiato/wiki/datamodels)
 
 * [Existing Service Options](https://github.com/Optum/mockiato/wiki/datamodels)
