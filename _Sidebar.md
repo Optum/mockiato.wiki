@@ -12,7 +12,7 @@
 
 * [Getting Started](https://github.com/Optum/mockiato/wiki/Getting-Started)
 
-* [Admin Panel](https://github.com/Optum/mockiato/wiki/datamodels)
+* [Admin Panel](https://github.com/Optum/mockiato/wiki/Admin-Panel)
 
 * **[Create A New Service](https://github.com/Optum/mockiato/wiki/datamodels)**
 
