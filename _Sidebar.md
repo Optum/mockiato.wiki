@@ -27,9 +27,9 @@
    * [OPEN API](https://github.com/Optum/mockiato/wiki/OPEN-API)
    * [WSDL](https://github.com/Optum/mockiato/wiki/WSDL)
 
-* [Existing Service Options](https://github.com/Optum/mockiato/wiki/datamodels)
+* [Existing Service Options](https://github.com/Optum/mockiato/wiki/Existing-Service-Options)
 
-* [Match Templates](https://github.com/Optum/mockiato/wiki/datamodels)
+* [Match Templates](https://github.com/Optum/mockiato/wiki/Match-Templatess)
 
-* [Troubleshooting](https://github.com/Optum/mockiato/wiki/datamodels)
+* [Troubleshooting](https://github.com/Optum/mockiato/wiki/Troubleshooting)
 
