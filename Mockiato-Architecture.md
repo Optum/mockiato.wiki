@@ -14,5 +14,5 @@ For more information on the methods available in the API, please see our Swagger
 
 All of the data that comprises a virtual service (base path, request data, response data, etc.) is stored in a Mongo database.
 Please see the next section for more information on the data models behind Mockiato.
-
-[Next page](https://github.com/Optum/mockiato/wiki/datamodels)
+<br><br><br>
+[Back](https://github.com/Optum/mockiato/wiki)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;[Next](https://github.com/Optum/mockiato/wiki/datamodels)
