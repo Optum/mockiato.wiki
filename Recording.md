@@ -12,7 +12,9 @@ a.	If Live api url is https://abc.com:XXXX/api/beta/member/v4.5/profile then hos
 10.	Select Filter response checkbox if you wish to filter based on status codes, strings, or header values.
 a.	Add any status codes, strings, or header values that you would like to omit from your recording.
 11.	Click the Publish button to create the recorder.  A popup window will appear with Recording Live url (Ex : http://mockiatoUrl/recording/live/PerfTestgroup/TestService ) the Live service. This Recording Live URL is where you direct your request to record the live service.
-Set up request and record SOAP/REST service.
+
+**Set up request and record SOAP/REST service.**
+
 1.	Using Firefox or Chrome browser navigate to https://mockiatoUrl/
 2.	Enter credentials to login to the application.
 3.	Open any SOAP/REST client (eg. SoapUI, Postman, etc.) to set up your request.
