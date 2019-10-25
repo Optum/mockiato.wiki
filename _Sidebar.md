@@ -14,7 +14,7 @@
 
 * [Admin Panel](https://github.com/Optum/mockiato/wiki/Admin-Panel)
 
-* **[Create A New Service](https://github.com/Optum/mockiato/wiki/Create-Soap-Service)**
+* **[Create A New Service](https://github.com/Optum/mockiato/wiki/Create-new-Service)**
 
    * [Create SOAP service](https://github.com/Optum/mockiato/wiki/Create-Soap-Service)
    * [Testing SOAP service](https://github.com/Optum/mockiato/wiki/Testing-SOAP-service)
