@@ -1,3 +1,5 @@
+<img width="804" alt="Screenshot 2019-10-25 at 5 09 40 PM" src="https://user-images.githubusercontent.com/42637261/67568620-5065cc00-f74a-11e9-9e84-950149448969.png">
+
 **Set up a recorder for a SOAP/REST service**
 1.	Using Firefox or Chrome browser navigate to mockiato url.
 2.	Enter credentials to login to the application.
