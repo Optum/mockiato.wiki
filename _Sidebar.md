@@ -22,8 +22,6 @@
 
    * [Bulk upload](https://github.com/Optum/mockiato/wiki/datamodels)
 
-   * [Bulk upload](https://github.com/Optum/mockiato/wiki/datamodels)
-
    * [OPEN API](https://github.com/Optum/mockiato/wiki/datamodels)
 
    * [WSDL](https://github.com/Optum/mockiato/wiki/datamodels)
