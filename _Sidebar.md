@@ -32,7 +32,5 @@
 
 * [Match Templates](https://github.com/Optum/mockiato/wiki/datamodels)
 
-* [Match Templates](https://github.com/Optum/mockiato/wiki/datamodels)
-
-* [Match Templates](https://github.com/Optum/mockiato/wiki/datamodels)
+* [Troubleshooting](https://github.com/Optum/mockiato/wiki/datamodels)
 
