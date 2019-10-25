@@ -1,3 +1,7 @@
+# Bulk Upload View
+***
+<img width="1133" alt="Screenshot 2019-10-25 at 5 34 39 PM" src="https://user-images.githubusercontent.com/42637261/67569922-c91a5780-f74d-11e9-9f76-ec38cf95d8e9.png">
+
 1.	Using Firefox or Chrome browser navigate to https://mockiatoUrl/
 2.	Enter credentials to login to the application.
 3.	Select the Bulk Upload button on the home page.
