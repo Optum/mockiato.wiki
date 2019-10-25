@@ -1,5 +1,4 @@
 # Create a Service View
 ***
 
-
-<img width="1146" alt="Screenshot 2019-10-25 at 5 15 56 PM" src="https://user-images.githubusercontent.com/42637261/67568911-23fe7f80-f74b-11e9-91e1-1d29eba9d72a.png">
+<img width="766" alt="Screenshot 2019-10-25 at 5 19 15 PM" src="https://user-images.githubusercontent.com/42637261/67569200-d33b5680-f74b-11e9-8562-2e81b1ac0059.png">
