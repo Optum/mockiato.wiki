@@ -1,4 +1,4 @@
-# What is Mockiato?
+### What is Mockiato?
 
 Mockiato is a web-based platform for API virtualization. Mockiato was developed at Optum to enable test automation, and can simulate REST APIs, SOAP services, and message-oriented middleware.
 
