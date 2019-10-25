@@ -16,10 +16,10 @@
 
 * **[Create A New Service](https://github.com/Optum/mockiato/wiki/datamodels)**
 
-   * [Create a SOAP service using a request/response pair]()
-   * [Testing direct SOAP service call]()
-   * [Create a REST service using a request/response pair]()
-   * [Testing direct REST service call]()
+   * [Create SOAP service]()
+   * [Testing SOAP service]()
+   * [Create REST service]()
+   * [Testing REST service]()
    * [MQ service]()
    * [Recording](https://github.com/Optum/mockiato/wiki/datamodels)
    * [Live Invocation](https://github.com/Optum/mockiato/wiki/datamodels)
