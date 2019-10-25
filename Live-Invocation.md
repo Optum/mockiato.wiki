@@ -1,3 +1,9 @@
+# Live Invocation configuration
+***
+<img width="571" alt="Screenshot 2019-10-25 at 5 38 45 PM" src="https://user-images.githubusercontent.com/42637261/67570159-5b226000-f74e-11e9-91e3-1956acb14d09.png">
+
+
+
 1.	Using Firefox or Chrome browser navigate to mockiato url.
 2.	Enter MS credentials to login to the application.
 3.	Select Browse->Services to locate the service on which you wish to enable live invocation.
