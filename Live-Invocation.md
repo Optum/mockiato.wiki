@@ -1,2 +1,18 @@
+1.	Using Firefox or Chrome browser navigate to mockiato url.
+2.	Enter MS credentials to login to the application.
+3.	Select Browse->Services to locate the service on which you wish to enable live invocation.
+4.	Check the “**Perform Live Invocation**” check box to display the options.
+5.	Select “**Invoke Pre or Post Virtual**” option as per your need
+* **Use Live Service First** – This option will tell Mockiato to call the live service first to get the response.  If there is an error in calling the live service then Mockiato will automatically check the request and provide the corresponding virtual response to user. 
+* **Use Virtual Service First** - This option will tell Mockiato to check the Mockiato service Repository first and will return the virtual response.  If the Mockiato service does not hav a match in its repository  then  Mockiato will automatically call the live service and provide the live response.
+6.	Set up live service details.
+*  Provide live service host name, port number, and base path.
+    * i.	ex.https://abc.com:XXXX/api/beta/member/v4.5/profile than  host is “abc.com” ,Port is XXXX , Base Path is “/api/beta/member/v4.5/profile”.
+*  Filter responses – Is used to filter out any unwanted responses based on status code, header value, or body string value.
+*  Select Use HTTPS checkbox if your service has HTTPS in its url.
+*  Select the Record Live Services checkbox if you would like to record the live request and response and add it to Mockiato.
+*  Click on Update button to add any changes.
+7.	Test your service and check response header value for “_mockiato-is-live-backend”.  If the value is true your response was returned from the live service.  If the value is false your response was returned by Mockiato.
+
 <br><br><br>
 [Back](https://github.com/Optum/mockiato/wiki/Recording)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;[Next](https://github.com/Optum/mockiato/wiki/Bulk-upload)
