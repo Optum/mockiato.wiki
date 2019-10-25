@@ -10,7 +10,7 @@
 
 * [Data Models](https://github.com/Optum/mockiato/wiki/datamodels)
 
-* [Getting Started](https://github.com/Optum/mockiato/wiki/datamodels)
+* [Getting Started](https://github.com/Optum/mockiato/wiki/Getting-Started)
 
 * [Admin Panel](https://github.com/Optum/mockiato/wiki/datamodels)
 
