@@ -1,2 +1,11 @@
+**Testing direct REST service call**
+1.	Open any REST client (eg. SoapUI, Postman, etc.) to test the service.
+2.	Use the Base URL which was displayed in the success pop up message when you created your service.  Alternately you can click the View Endpoints button in the upper right corner when viewing the service or you can select the Service info button on the services screen.
+3.	Select payload type.
+4.	Add Payload, relative path, or query parameters depending on payload type.
+5.	Use request body from your virtual service in the request field of your REST client.
+6.	Submit request.
+7.	Verify response payload returns expected result.
+
 <br><br><br>
 [Back](https://github.com/Optum/mockiato/wiki/Create-REST-service)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;[Next](https://github.com/Optum/mockiato/wiki/MQ-service)
