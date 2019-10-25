@@ -1,4 +1,4 @@
-Create a REST service using a request/response pair
+**Create a REST service using a request/response pair**
 1.	Using Firefox or Chrome browser navigate to mockiato url.
 2.	Ente credentials to login to the application.
 3.	Click on  Req/Res Pair button on the home page.
