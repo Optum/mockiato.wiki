@@ -22,8 +22,8 @@
    * [Testing REST service](https://github.com/Optum/mockiato/wiki/Testing-REST-service)
    * [MQ service](https://github.com/Optum/mockiato/wiki/MQ-service)
    * [Recording](https://github.com/Optum/mockiato/wiki/Recording)
-   * [Live Invocation](https://github.com/Optum/mockiato/wiki/datamodels)
-   * [Bulk upload](https://github.com/Optum/mockiato/wiki/datamodels)
+   * [Live Invocation](https://github.com/Optum/mockiato/wiki/Live-Invocation)
+   * [Bulk upload](https://github.com/Optum/mockiato/wiki/Bulk-upload)
    * [OPEN API](https://github.com/Optum/mockiato/wiki/datamodels)
    * [WSDL](https://github.com/Optum/mockiato/wiki/datamodels)
 
