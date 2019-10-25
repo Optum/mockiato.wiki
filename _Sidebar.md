@@ -29,7 +29,7 @@
 
 * [Existing Service Options](https://github.com/Optum/mockiato/wiki/Existing-Service-Options)
 
-* [Match Templates](https://github.com/Optum/mockiato/wiki/Match-Templatess)
+* [Match Templates](https://github.com/Optum/mockiato/wiki/Match-Templates)
 
 * [Troubleshooting](https://github.com/Optum/mockiato/wiki/Troubleshooting)
 
