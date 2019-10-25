@@ -24,8 +24,8 @@
    * [Recording](https://github.com/Optum/mockiato/wiki/Recording)
    * [Live Invocation](https://github.com/Optum/mockiato/wiki/Live-Invocation)
    * [Bulk upload](https://github.com/Optum/mockiato/wiki/Bulk-upload)
-   * [OPEN API](https://github.com/Optum/mockiato/wiki/datamodels)
-   * [WSDL](https://github.com/Optum/mockiato/wiki/datamodels)
+   * [OPEN API](https://github.com/Optum/mockiato/wiki/OPEN-API)
+   * [WSDL](https://github.com/Optum/mockiato/wiki/WSDL)
 
 * [Existing Service Options](https://github.com/Optum/mockiato/wiki/datamodels)
 
