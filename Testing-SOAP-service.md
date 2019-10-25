@@ -1,1 +1,1 @@
-ff
+Testing SOAP service
