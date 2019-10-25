@@ -13,4 +13,4 @@
 1. Click on 'Publish' button.
 1. A pop up should appear showing your virtual service URL.
 <br><br><br>
-[Back](https://github.com/Optum/mockiato/wiki/Admin-Panel)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;[Next](https://github.com/Optum/mockiato/wiki/Testing-SOAP-service)
+[Back](https://github.com/Optum/mockiato/wiki/Create-new-Service)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;[Next](https://github.com/Optum/mockiato/wiki/Testing-SOAP-service)
