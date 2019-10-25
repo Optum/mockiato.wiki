@@ -1,3 +1,8 @@
+# Browse Services View
+***
+
+![image](https://user-images.githubusercontent.com/42637261/67569780-6628c080-f74d-11e9-9b93-f9ec8e57a5c4.png)
+
 **Update**
 1.	Find the service you wish to update by selecting Browse->Services from the menu bar.  Filter by Group/Owner if you do not own the service.
 2.	Click on the name of the service in the left hand column.
