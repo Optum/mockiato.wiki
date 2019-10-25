@@ -1,4 +1,4 @@
-**Wiki**
+**Mockiato Wiki**
 
 * [Home](https://github.com/Optum/mockiato/wiki/What-is-Mockiato%3F)
 
