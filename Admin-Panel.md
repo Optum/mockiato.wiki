@@ -25,3 +25,5 @@ This page allows you to manage groups and group users.  Functions include mainly
 1. User will now be part of the group.
 
 **Note** you can also delete an unused group from mockiato. Also you can see group and owner info of each group in mockiato.
+<br><br><br>
+[Back](https://github.com/Optum/mockiato/wiki)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;[Next](https://github.com/Optum/mockiato/wiki/Mockiato-Architecture)
