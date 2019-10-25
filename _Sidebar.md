@@ -1,4 +1,4 @@
-**Mockiato**
+**Mockiato ☕**
 
 * [Home](https://github.com/Optum/mockiato/wiki)
 
