@@ -1,3 +1,7 @@
+# OpenSpec Upload View
+***
+<img width="942" alt="Screenshot 2019-10-25 at 5 41 27 PM" src="https://user-images.githubusercontent.com/42637261/67570324-b2283500-f74e-11e9-929e-2a9161e0b179.png">
+
 1.	Using Firefox or Chrome browser navigate to https://mockiatUrl/
 2.	Enter credentials to login to the application.
 3.	Select the OpenAPI button on the home page.
