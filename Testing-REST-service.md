@@ -1,1 +1,1 @@
-ee
+Testing REST service
