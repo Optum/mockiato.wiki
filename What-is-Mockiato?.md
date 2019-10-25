@@ -4,4 +4,4 @@ Mockiato can generate realistic data for testing, and export it to JSON, XML, or
 
 Mockiato is built on open-source technologies like Node.js and MongoDB, and was designed API-first with cloud readiness in mind. It exposes a RESTful API to programmatically interact with your services, as well as a modern web interface and command-line client.
 
-[Next page](https://github.com/Optum/mockiato/wiki/What-is-Mockiato%3F)
+[Next page](https://github.com/Optum/mockiato/wiki/Mockiato-Architecture)
