@@ -1,1 +1,1 @@
-sdsada
+MQ SERVICE
