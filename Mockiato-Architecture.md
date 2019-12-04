@@ -8,7 +8,7 @@ Mockiato provides a simple, intuitive interface for managing virtual services. B
 
 In Mockiato, virtual services are considered resources. A REST API is exposed to facilitate CRUD (create, read, update, delete) operations on these resources.
 
-For more information on the methods available in the API, please see our Swagger documentation.
+For more information on the methods available in the API, please see our Swagger documentation available with in application.
 
 **NoSQL**
 
