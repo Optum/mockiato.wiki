@@ -17,6 +17,7 @@
 * **[Create A New Service](https://github.com/Optum/mockiato/wiki/Create-new-Service)**
 
    * [Create SOAP service](https://github.com/Optum/mockiato/wiki/Create-Soap-Service)
+   * [Testing Automation](https://github.com/Optum/mockiato/wiki/Testing-Automation)
    * [Testing SOAP service](https://github.com/Optum/mockiato/wiki/Testing-SOAP-service)
    * [Create REST service](https://github.com/Optum/mockiato/wiki/Create-REST-service)
    * [Testing REST service](https://github.com/Optum/mockiato/wiki/Testing-REST-service)
