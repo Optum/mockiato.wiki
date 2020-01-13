@@ -32,5 +32,7 @@
 
 * [Match Templates](https://github.com/Optum/mockiato/wiki/Match-Templates)
 
+* [API Testing Tool](https://github.com/Optum/mockiato/wiki/API-Testing-Tool)
+
 * [Troubleshooting](https://github.com/Optum/mockiato/wiki/Troubleshooting)
 
