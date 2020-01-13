@@ -1,7 +1,8 @@
 # Browse Services View
 ***
 
-![image](https://user-images.githubusercontent.com/42637261/67569780-6628c080-f74d-11e9-9b93-f9ec8e57a5c4.png)
+<img width="1142" alt="Screenshot 2020-01-13 at 5 31 58 PM" src="https://user-images.githubusercontent.com/42637261/72254760-0266b300-362b-11ea-8c7f-c8e1e21ab3ec.png">
+
 
 **Update**
 1.	Find the service you wish to update by selecting Browse->Services from the menu bar.  Filter by Group/Owner if you do not own the service.
@@ -28,5 +29,10 @@
 2.	Click the Restore button to the right side of your service.
    
   Note that if you don't restore a deleted service for 1 month. It will be deleted automatically from archive service list or system. You can set the max ideal time for a deleted service in env. variable
+
+
+**Test**
+1.	Find the service you wish to restore by clicking Browse on the menu bar and selecting Test depending on the location of the service.. A new Test Service page will open and you can test all your rrpair related to the service. Filter by Group/Owner if you do not own the service. You can test services of other users/owner/group.
+2.	Click the Restore button to the right side of your service.
 <br><br><br>
 <u>[Back](https://github.com/Optum/mockiato/wiki/WSDL)</u>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<u>[Next](https://github.com/Optum/mockiato/wiki/Match-Templates)</u>
