@@ -1,0 +1,6 @@
+We have a Mockiato Statistics page available in the tool. This is for reporting purpose. You can check complete Mockiato usages details in this report. This shows no. of different types of Services available, Users & Groups available, Total transacations, Services & Transactions count based on Group Names. You can also sort Services & Transactions count details to see which group have maximum no. of service or which group have used mockiato maximum no. of times. Below is screen shot of the reporting page in Mockiato.
+<br><br>
+<img width="1030" alt="Screenshot 2020-01-13 at 6 49 12 PM" src="https://user-images.githubusercontent.com/42637261/72259029-82921600-3635-11ea-9b09-4ae4cf210f98.png">
+
+<br><br><br>
+<u>[Back](https://github.com/Optum/mockiato/wiki/API-Testing-Tool)</u>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<u>[Next](https://github.com/Optum/mockiato/wiki/Troubleshooting)</u>
