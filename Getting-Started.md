@@ -1,4 +1,4 @@
-# Mockiato home scren
+# Mockiato Home Screen
 ***
 
 
