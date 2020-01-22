@@ -8,7 +8,7 @@
 
 * [Mockiato Architecture](https://github.com/Optum/mockiato/wiki/Mockiato-Architecture)
 
-* [Data Models](https://github.com/Optum/mockiato/wiki/datamodels)
+* [Data Models](https://github.com/Optum/mockiato/wiki/Data-Models)
 
 * [Getting Started](https://github.com/Optum/mockiato/wiki/Getting-Started)
 
