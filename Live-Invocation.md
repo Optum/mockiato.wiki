@@ -10,7 +10,7 @@
 4.	Check the “**Perform Live Invocation**” check box to display the options.
 5.	Select “**Invoke Pre or Post Virtual**” option as per your need
 * **Use Live Service First** – This option will tell Mockiato to call the live service first to get the response.  If there is an error in calling the live service then Mockiato will automatically check the request and provide the corresponding virtual response to user. 
-* **Use Virtual Service First** - This option will tell Mockiato to check the Mockiato service Repository first and will return the virtual response.  If the Mockiato service does not hav a match in its repository  then  Mockiato will automatically call the live service and provide the live response.
+* **Use Virtual Service First** - This option will tell Mockiato to check the Mockiato service Repository first and will return the virtual response.  If the Mockiato service does not have a match in its repository  then  Mockiato will automatically call the live service and provide the live response.
 6.	Set up live service details.
 *  Provide live service host name, port number, and base path.
     * i.	ex.https://abc.com:XXXX/api/beta/member/v4.5/profile than  host is “abc.com” ,Port is XXXX , Base Path is “/api/beta/member/v4.5/profile”.
