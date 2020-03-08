@@ -1,4 +1,4 @@
-We have recently introduced automation testing of mock API created in Mockiato. You don't need to use external rest-client tool to test your mock services. 
+We have recently introduced automation testing of mock API created in Mockiato. You don't need to use an external rest-client tool to test your mock services. 
 
 If you browse your service you have a test button associated with each service. You can test your services and also other user's services. No authorization needed to Test other's services.
 
