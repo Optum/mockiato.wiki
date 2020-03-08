@@ -1,9 +1,9 @@
 Common issues
 1.	My virtual service doesn’t work.
 	 * Verify that your service has been virtualized.
-	 * Verify that you are sending your request to the correct url.
-	 * Check for typos in both the url and in the request payload you are sending.
-	 * Verify you are using the correct http method.
+	 * Verify that you are sending your request to the correct URL.
+	 * Check for typos in both the URL and in the request payload you are sending.
+	 * Verify you are using the correct Http method.
 	 * Verify you are sending your request using the correct content type.
 2.	My test case isn’t working/doesn’t match/returns the wrong result.
 	 * Verify that your test case has been virtualized.
