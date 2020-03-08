@@ -1,5 +1,5 @@
 **Create a SOAP service using a request/response pair**
-1. Using Firefox or Chrome browser navigate to mockiato url.
+1. Using Firefox or Chrome browser navigate to mockiato URL.
 1. Ente credentials to login to the application.
 1. Click on  Req/Res Pair button on the home page.
 1. Select the radio button for 'SOAP' Service Type and select the group you just created from the Group dropdown box.  
