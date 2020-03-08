@@ -6,7 +6,7 @@
 
 **Update**
 1.	Find the service you wish to update by selecting Browse->Services from the menu bar.  Filter by Group/Owner if you do not own the service.
-2.	Click on the name of the service in the left hand column.
+2.	Click on the name of the service in the left-hand column.
 3.	Update any field (Req/Res Pair, Label etc) or add/remove a pair using the Add or Delete buttons.
 4.	Click on 'Update'.
 5.	Test updated service and verify response payload returns expected result.
@@ -28,7 +28,7 @@
 1.	Find the service you wish to restore by clicking Browse on the menu bar and selecting Archive depending on the location of the service.  Filter by Group/Owner if you do not own the service.
 2.	Click the Restore button to the right side of your service.
    
-  Note that if you don't restore a deleted service for 1 month. It will be deleted automatically from archive service list or system. You can set the max ideal time for a deleted service in env. variable
+  Note that if you don't restore a deleted service for 1 month. It will be deleted automatically from the archive service list or system. You can set the max ideal time for a deleted service in env. variable
 
 
 **Test**
