@@ -34,6 +34,8 @@
 
 * [API Testing Tool](https://github.com/Optum/mockiato/wiki/API-Testing-Tool)
 
+* [Search Searvice](https://github.com/Optum/mockiato/wiki/Search-Service)
+
 * [Reporting](https://github.com/Optum/mockiato/wiki/Reporting)
 
 * [Troubleshooting](https://github.com/Optum/mockiato/wiki/Troubleshooting)
